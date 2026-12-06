@@ -1,9 +1,9 @@
 
 # PageNest - Sample Bookstore Website
 
-**Name:** Your Name
+Name: Pratyush sharma
 
-**Registration Number:** Your Registration Number
+Registration Number: 261810700024
 
 ## About the Project
 
